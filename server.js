@@ -32,7 +32,7 @@ nconf.defaults({
         account: 'UA-2069672-4'
     },
     redis: {
-        url: 'redis://127.0.0.1:6379',
+        url: 'redis://red-dcaj1ie7bikc73clpa3g:6379',
         prefix: '#scrumblr#'
     }
 });
