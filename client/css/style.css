@@ -834,4 +834,8 @@ img {
     background: #FDF0F0 !important;
     border-top: 8px solid #FAD1D1 !important;
 }
+.card {
+    transform: scale(0.65);
+    transform-origin: top left;
+}
 }
