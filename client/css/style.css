@@ -777,7 +777,38 @@ img {
   #pen[data-ison=false] {
 	  color: grey;
   }
+/* Bandeau de légende en haut du tableau */
+.legende-atelier {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    margin: 10px auto;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    font-family: sans-serif;
+    font-size: 14px;
+    flex-wrap: wrap;
+}
 
+.legende-titre {
+    font-weight: bold;
+    color: #333;
+    margin-right: 5px;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    color: #222;
+}
+
+.badge-bleu   { background-color: #B3E5FC; }
+.badge-orange { background-color: #FFD180; }
+.badge-vert   { background-color: #C8E6C9; }
 
   #pen[data-ison=true] {
 	color: black;
