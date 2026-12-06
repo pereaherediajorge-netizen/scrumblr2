@@ -814,3 +814,20 @@ img {
 	color: black;
 	opacity: 1;
 }
+/* Colonne 1 : Léa (Lilas) */
+#board-dimentions td:nth-child(1) {
+    background: #F3E5F5 !important;
+    border-top: 8px solid #E1B4F3 !important;
+}
+
+/* Colonne 2 : Myriam (Crème / Sable) */
+#board-dimentions td:nth-child(2) {
+    background: #FEF7E6 !important;
+    border-top: 8px solid #FBE4B4 !important;
+}
+
+/* Colonne 3 : Sophie (Rose saumon) */
+#board-dimentions td:nth-child(3) {
+    background: #FDF0F0 !important;
+    border-top: 8px solid #FAD1D1 !important;
+}
